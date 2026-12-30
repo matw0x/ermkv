@@ -1,0 +1,30 @@
+{
+  "tests": {
+    "ПР5": {
+      "count": 35,
+      "result": "OK"
+    },
+    "ПР6": {
+      "count": 22,
+      "result": "OK"
+    }
+  },
+  "source_files_unchanged": true,
+  "visual_review_in_word": "Skipped at user request",
+  "documents": [
+    {
+      "file": "/Users/macbook14/ermv2/ermkv/ПР5/ПР5 — подробный проверенный отчёт.docx",
+      "sha256": "c539477ecbc9d1dffbfaf88ffc5f95144a6e80e8eb2f1dfcd08f4ebba19888e4",
+      "images": 9,
+      "tables": 10,
+      "size_bytes": 9980648
+    },
+    {
+      "file": "/Users/macbook14/ermv2/ermkv/ПР6/ПР6 — подробный проверенный отчёт.docx",
+      "sha256": "ea24da0998cf1de10d9491d850bd3f539560e1c986a84bd662b5570a32aa30fb",
+      "images": 15,
+      "tables": 13,
+      "size_bytes": 26613324
+    }
+  ]
+}
